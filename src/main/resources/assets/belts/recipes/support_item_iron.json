@@ -1,0 +1,7 @@
+{
+  "conditions": [ { "type": "belts:no_copper" } ],
+  "type": "forge:ore_shaped",
+  "pattern": ["   ", "pip", " p "],
+  "key": { "i": { "type": "forge:ore_dict", "ore": "ingotIron" }, "p": { "type": "forge:ore_dict", "ore": "plankWood" } },
+  "result": { "item": "belts:conveyor_support", "count": 4 }
+}

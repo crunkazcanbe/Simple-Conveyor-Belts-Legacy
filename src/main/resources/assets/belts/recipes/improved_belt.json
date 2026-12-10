@@ -1,0 +1,6 @@
+{
+  "type": "forge:ore_shaped",
+  "pattern": ["bbb", "brb", "bbb"],
+  "key": { "b": { "item": "belts:belt" }, "r": { "type": "forge:ore_dict", "ore": "dustRedstone" } },
+  "result": { "item": "belts:improved_belt", "count": 8 }
+}

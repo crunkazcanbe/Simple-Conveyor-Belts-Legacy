@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "belts:conveyor_support",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "belts:conveyor_support"
+    },
+    "facing=south": {
+      "model": "belts:conveyor_support",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "belts:conveyor_support",
+      "y": 270
+    }
+  }
+}

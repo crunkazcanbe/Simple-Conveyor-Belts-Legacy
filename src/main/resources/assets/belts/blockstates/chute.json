@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "belts:chute",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "belts:chute"
+    },
+    "facing=south": {
+      "model": "belts:chute",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "belts:chute",
+      "y": 270
+    }
+  }
+}

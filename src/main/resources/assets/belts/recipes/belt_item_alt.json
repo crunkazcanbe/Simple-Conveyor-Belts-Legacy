@@ -1,0 +1,7 @@
+{
+  "_comment": "upstream uses dried kelp (not in 1.12) -> leather",
+  "type": "forge:ore_shaped",
+  "pattern": ["   ", "cic", "   "],
+  "key": { "c": { "item": "minecraft:leather" }, "i": { "type": "forge:ore_dict", "ore": "stickWood" } },
+  "result": { "item": "belts:belt", "count": 8 }
+}
